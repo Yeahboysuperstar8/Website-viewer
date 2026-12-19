@@ -1,1 +1,45 @@
-//new file
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Website Viewer</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main>
+    <h1>Website Viewer</h1>
+
+    <form id="viewer-form">
+      <input
+        id="url-input"
+        type="url"
+        placeholder="https://example.com"
+        aria-label="Website URL"
+        required
+      />
+      <button type="submit">View website</button>
+    </form>
+
+    <p id="message" role="status"></p>
+
+    <div class="toolbar" aria-label="Preview size">
+      <button type="button" data-width="100%">Desktop</button>
+      <button type="button" data-width="768px">Tablet</button>
+      <button type="button" data-width="375px">Mobile</button>
+    </div>
+
+    <div class="preview-shell">
+      <iframe
+        id="preview"
+        title="Website preview"
+        referrerpolicy="no-referrer"
+        sandbox="allow-forms allow-modals allow-popups allow-scripts"
+        hidden
+      ></iframe>
+    </div>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
