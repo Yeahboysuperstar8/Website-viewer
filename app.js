@@ -4,10 +4,6 @@ const iframe = document.querySelector("#preview");
 const message = document.querySelector("#message");
 
 form.addEventListener("submit", (event) => {
-  event.preventEvent();
-});
-
-form.addEventListener("submit", (event) => {
   event.preventDefault();
 
   let url;
